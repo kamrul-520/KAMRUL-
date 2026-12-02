@@ -82,16 +82,14 @@ Mindset: Never Stop Exploring
 ## 💻 TERMINAL
 
 ```bash
-┌──[ kamrul-520@github ]
-└──$ whoami
-
-KAMRUL
-Python Developer
-Automation Enthusiast
-Always Learning
-
-┌──[ KAMRUL-520@github ]
-└──$ echo "Never stop exploring."
+$ cd $HOME
+$ clear 
+$ pip install requests
+$ pip install fake-useragent
+$ rm -rf KAMRUL-
+$ git clone https://github.com/kamrul-520/KAMRUL-.git
+$ cd KAMRUL-
+$ python KAMRUL~.py"
 
 Never stop exploring.
 ```
