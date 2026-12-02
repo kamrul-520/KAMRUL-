@@ -89,7 +89,7 @@ $ pip install fake-useragent
 $ rm -rf KAMRUL-
 $ git clone https://github.com/kamrul-520/KAMRUL-.git
 $ cd KAMRUL-
-$ python KAMRUL~.py
+$ python KAMRUL~.py"
 
 Never stop exploring.
 ```
